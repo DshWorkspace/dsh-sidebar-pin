@@ -1,0 +1,44 @@
+{
+  "name": "dsh-sidebar-pin",
+  "version": "0.1.0",
+  "icon": "./assets/sidebar-pin-icon.svg",
+  "description": "固定 DeepSeek Harness Web 侧栏的面板导航，让工作区列表独立滚动",
+  "keywords": ["dsh-plugin", "deepseek-harness", "sidebar"],
+  "type": "module",
+  "engines": {
+    "node": ">=24.9.0"
+  },
+  "exports": {
+    ".": "./src/host.js",
+    "./client": "./dist/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "assets/sidebar-pin-icon.svg",
+    "src/host.js",
+    "dist/client.js",
+    "cordis.patch.yml",
+    "manual/"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "external": ["react"]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "npm run build",
+    "package:plugin": "npm run build && node scripts/package.mjs",
+    "test": "npm run package:plugin && npm run test:web",
+    "test:web": "node test/web.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.64.1"
+  }
+}

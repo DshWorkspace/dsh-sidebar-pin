@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" role="img" aria-labelledby="title">
+  <title id="title">DSH Sidebar Pin</title>
+  <style>
+    :root { color: #15171c }
+    .accent { color: #315efb }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #f4f5f7 }
+      .accent { color: #7ea5ff }
+    }
+  </style>
+  <g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12 4H6a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-3M9 4v18"/>
+    <path class="accent" d="M16 4h6m-5 0-.5 5-2 2h9l-2-2-.5-5m-2 7v5"/>
+  </g>
+</svg>
