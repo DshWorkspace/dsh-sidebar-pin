@@ -42,7 +42,7 @@ jobs:
 
   publish-npm:
     needs: build
-    if: github.ref_type == 'tag'
+    if: github.ref_type == 'tag' && vars.SKIP_NPM_PUBLISH != 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -60,7 +60,6 @@ jobs:
       - run: npm publish "./artifacts/$ARCHIVE" --access public
         env:
           ARCHIVE: ${{ needs.build.outputs.archive }}
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
   github-release:
     needs: build
