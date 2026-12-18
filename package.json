@@ -1,6 +1,6 @@
 {
   "name": "dsh-sidebar-pin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "icon": "./assets/sidebar-pin-icon.svg",
   "description": "固定 DeepSeek Harness Web 侧栏的面板导航，让工作区列表独立滚动",
   "keywords": ["dsh-plugin", "deepseek-harness", "sidebar"],
